@@ -21,9 +21,9 @@ RUN apk --upgrade --no-cache add \
   && git clone --depth 1 --branch ${PYALPM_VERSION} https://gitlab.archlinux.org/archlinux/pyalpm.git \
   && pip wheel -w /wheelhouse --no-deps --no-build-isolation /pyalpm \
   && mkdir -p /wheelhouse/repaired \
-  && built_wheel="$(ls /wheelhouse/pyalpm-${PYALPM_VERSION}-*.whl)" \
+  && built_wheel="$(ls /wheelhouse/pyalpm-*.whl)" \
   && auditwheel repair -w /wheelhouse/repaired/ "${built_wheel}" --strip \
-  && repaired_wheel="$(ls /wheelhouse/repaired/pyalpm-${PYALPM_VERSION}-*.whl)" \
+  && repaired_wheel="$(ls /wheelhouse/repaired/pyalpm-*.whl)" \
   && auditwheel show "${repaired_wheel}"
 
 FROM python:3.14.8-alpine3.24
