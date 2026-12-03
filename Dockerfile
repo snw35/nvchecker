@@ -1,6 +1,6 @@
-FROM python:3.14.8-alpine3.24 AS wheelbuilder
+FROM python:3.15.2-alpine3.24 AS wheelbuilder
 
-ENV PYALPM_VERSION 0.12.0
+ENV PYALPM_VERSION 0.12.1
 
 # Never hardcode the CPython ABI tag (cp3XX) in the wheel filenames below: the
 # automated updater moves the python base image (BASE / BASE_WHEELBUILDER) and
@@ -26,14 +26,14 @@ RUN apk --upgrade --no-cache add \
   && repaired_wheel="$(ls /wheelhouse/repaired/pyalpm-*.whl)" \
   && auditwheel show "${repaired_wheel}"
 
-FROM python:3.14.8-alpine3.24
+FROM python:3.15.2-alpine3.24
 
-ENV TORNADO_VERSION 6.5.10
-ENV PYCURL_VERSION 7.48.0
+ENV TORNADO_VERSION 6.6.2
+ENV PYCURL_VERSION 7.49.0
 ENV NVCHECKER_VERSION 2.22
-ENV PACKAGING_VERSION 26.3
+ENV PACKAGING_VERSION 26.4
 ENV AWESOMEVERSION_VERSION 25.8.0
-ENV PYALPM_VERSION 0.12.0
+ENV PYALPM_VERSION 0.12.1
 
 COPY docker-entrypoint.sh /
 # The repaired wheel carries a version-dependent ABI tag, so copy the whole

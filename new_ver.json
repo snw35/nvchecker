@@ -6,31 +6,31 @@
       "url": "https://pypi.org/project/awesomeversion/25.8.0/"
     },
     "BASE": {
-      "version": "3.14.8-alpine3.24"
+      "version": "3.15.2-alpine3.24"
     },
     "BASE_WHEELBUILDER": {
-      "version": "3.14.8-alpine3.24"
+      "version": "3.15.2-alpine3.24"
     },
     "NVCHECKER": {
       "version": "2.22",
       "url": "https://pypi.org/project/nvchecker/2.22/"
     },
     "PACKAGING": {
-      "version": "26.3",
-      "url": "https://pypi.org/project/packaging/26.3/"
+      "version": "26.4",
+      "url": "https://pypi.org/project/packaging/26.4/"
     },
     "PYALPM": {
-      "version": "0.12.0",
-      "revision": "1d7e8f5dc11f8f9b68dd142fa9b2a201c7618a77",
-      "url": "https://gitlab.archlinux.org/archlinux/pyalpm/-/tags/0.12.0"
+      "version": "0.12.1",
+      "revision": "538375f2d265830fda17d64f511aec0c12602376",
+      "url": "https://gitlab.archlinux.org/archlinux/pyalpm/-/tags/0.12.1"
     },
     "PYCURL": {
-      "version": "7.48.0",
-      "url": "https://pypi.org/project/pycurl/7.48.0/"
+      "version": "7.49.0",
+      "url": "https://pypi.org/project/pycurl/7.49.0/"
     },
     "TORNADO": {
-      "version": "6.5.10",
-      "url": "https://pypi.org/project/tornado/6.5.10/"
+      "version": "6.6.2",
+      "url": "https://pypi.org/project/tornado/6.6.2/"
     }
   }
 }
